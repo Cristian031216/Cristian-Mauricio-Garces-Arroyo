@@ -1,0 +1,15 @@
+body {
+    margin: o;
+    padding: 0;
+    background: linear-gradient(to bottom, #003366, #3399ff);
+    min-height: 100vh;
+}
+
+.elemento-con-degradado {
+    width: 200px;
+    height: 100px;
+    background: linear-gradient(to right, #0066cc, #66ccff);
+    border: none;
+    color: white;
+    font-size: 16px;
+}
